@@ -1,0 +1,7 @@
+{
+    "AllowIncrease": true,
+    "AllowDecrease": true,
+    "MaxVariancePercent": 25,
+    "BiasTowardLonger": 0.5,
+    "MinimumRaidTimeMinutes": 10
+}
